@@ -2,7 +2,8 @@
 
 **Audience:** engineers familiar with pub/sub messaging and streaming.  
 **Duration:** 1-2 hours.  
-**Requirements:** macOS or Linux, sh, Internet access to `demo.nats.io` (lab 8) and several terminals (up to seven in lab 4).
+**Requirements:** macOS or Linux, sh, Internet access to `demo.nats.io` (lab 8) and several terminals (up to seven in lab 4).  
+**Slides:** [Your MQTT Broker Is Holding You Back (PDF)](materials/Your-MQTT-Broker-Is-Holding-You-Back.pdf)
 
 Run each lab in order.  
 Commands assume you are in a fresh `mqtt-nats-workshop` directory.  
